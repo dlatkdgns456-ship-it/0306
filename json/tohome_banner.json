@@ -1,0 +1,24 @@
+[
+  {
+    "id": 1,
+    "title": "이탈리아 천연 민트 성분 마비스 치약",
+    "subtitle": "깨끗한 구강 케어 경험해보세요",
+    "bg_color": "#e5e5e5",
+    "main_img": "img/tohome/main_01.jpg"
+  },
+  {
+    "id": 2,
+    "title": "잘 말리고 깔끔하게 손질한 우리 건어물",
+    "subtitle": "밑반찬 재료로 제안드려요",
+    "bg_color": "#d9eaf2",
+    "main_img": "img/tohome/top_event.jpg"
+  },
+  {
+    "id": 2,
+    "title": "잘 말리고 깔끔하게 손질한 우리 건어물",
+    "subtitle": "밑반찬 재료로 제안드려요",
+    "bg_color": "#d9eaf2",
+    "main_img": "img/tohome/sale_banner.jpg"
+  }
+  
+]

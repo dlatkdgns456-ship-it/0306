@@ -1,0 +1,29 @@
+[
+  {
+    "id": 1,
+    "name": "[올레움] 히스피니아 250ml 3종 선물세트",
+    "description": "고급스러운 패키지의 프리미엄 오일 세트",
+    "price": 140000,
+    "original_price": 165000,
+    "discount": "15%",
+    "main_img": "img/tohome/special_oil1.jpg"
+  },
+  {
+    "id": 2,
+    "name": "[올레움] 히스피니아 500ml 3종 선물세트",
+    "description": "스페인 올리브 오일의 정수",
+    "price": 189990,
+    "original_price": 223000,
+    "discount": "15%",
+    "main_img": "img/tohome/special_oil2.jpg"
+  },
+  {
+    "id": 3,
+    "name": "[폰테베키오] 모데나 발사믹 I.G.P (7메달)",
+    "description": "250ml 리미티드 에디션 발사믹",
+    "price": 212500,
+    "original_price": 250000,
+    "discount": "15%",
+    "main_img": "img/tohome/special_balsamic.jpg"
+  }
+]

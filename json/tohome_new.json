@@ -1,0 +1,42 @@
+[
+  {
+    "id": 1,
+    "name": "[새벽시장] 단호박 1개 (800g, 뉴질랜드산)",
+    "description": "포근포근하고 달콤한 제철 단호박",
+    "price": 3700,
+    "original_price": 3700,
+    "discount": "0%",
+    "badge": "신상품",
+    "main_img": "img/tohome/new_squash.jpg"
+  },
+  {
+    "id": 2,
+    "name": "[약속농장] 백화점 쌈두릅 200g",
+    "description": "향긋한 봄 내음을 담은 신선 쌈두릅",
+    "price": 7100,
+    "original_price": 7100,
+    "discount": "0%",
+    "badge": "신상품",
+    "main_img": "img/tohome/new_durub.jpg"
+  },
+  {
+    "id": 3,
+    "name": "[로얄코펜하겐] 블루 플레인 플레이트 19cm 2P",
+    "description": "식탁 위 품격을 더하는 명품 도자기",
+    "price": 304000,
+    "original_price": 380000,
+    "discount": "20%",
+    "badge": "신상품",
+    "main_img": "img/tohome/new_plate1.jpg"
+  },
+  {
+    "id": 4,
+    "name": "[로얄코펜하겐] 블루 엘레먼츠 플레이트 19cm 2P",
+    "description": "섬세한 패턴이 돋보이는 블루 엘레먼츠",
+    "price": 272000,
+    "original_price": 340000,
+    "discount": "20%",
+    "badge": "신상품",
+    "main_img": "img/tohome/new_plate2.jpg"
+  }
+]

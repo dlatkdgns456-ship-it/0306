@@ -1,0 +1,29 @@
+[
+  {
+    "id": 1,
+    "name": "[새벽시장] 완도산 데친 돌문어",
+    "description": "산지 직송으로 신선하게 즐기는 돌문어",
+    "price": 20820,
+    "original_price": 24500,
+    "discount": "15%",
+    "main_img": "img/tohome/bargain_octopus.jpg"
+  },
+  {
+    "id": 2,
+    "name": "[새벽시장] 방울 토마토 500g",
+    "description": "탱글탱글 신선한 제철 방울 토마토",
+    "price": 7900,
+    "original_price": 9300,
+    "discount": "15%",
+    "main_img": "img/tohome/bargain_tomato.jpg"
+  },
+  {
+    "id": 3,
+    "name": "[하림] 자연실록 동물복지 가슴살",
+    "description": "건강하게 키운 하림 닭가슴살",
+    "price": 8250,
+    "original_price": 11000,
+    "discount": "25%",
+    "main_img": "img/tohome/bargain_chicken.jpg"
+  }
+]
